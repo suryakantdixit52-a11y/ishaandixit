@@ -1,0 +1,100 @@
+:root {
+    --bg: linear-gradient(135deg, #1e1e2f, #2c3e50);
+    --card: rgba(255,255,255,0.1);
+    --accent: #00c9a7;
+    --text: white;
+}
+
+.light {
+    --bg: #f1f5f9;
+    --card: white;
+    --accent: #0ea5e9;
+    --text: black;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    text-align: center;
+    transition: 0.3s;
+}
+
+header {
+    padding: 30px;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background: var(--card);
+    padding: 20px;
+    border-radius: 15px;
+    width: 320px;
+    backdrop-filter: blur(10px);
+}
+
+.timer {
+    font-size: 3em;
+    margin: 15px 0;
+}
+
+.progress {
+    height: 8px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    width: 0%;
+    background: var(--accent);
+}
+
+button {
+    padding: 8px 18px;
+    margin: 5px;
+    border: none;
+    border-radius: 20px;
+    background: var(--accent);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+input {
+    padding: 6px;
+    width: 60px;
+    text-align: center;
+}
+
+.breath {
+    width: 80px;
+    height: 80px;
+    margin: 20px auto;
+    border-radius: 50%;
+    background: var(--accent);
+    animation: breathe 6s infinite;
+}
+
+@keyframes breathe {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.6); }
+    100% { transform: scale(1); }
+}
+
+footer {
+    padding: 20px;
+    opacity: 0.6;
+}

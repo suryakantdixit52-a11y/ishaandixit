@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MindForge - Mental Performance</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>MindForge</h1>
+    <p>Train Your Brain. Master Focus. Reset Stress.</p>
+    <button onclick="toggleMode()">Toggle Dark/Light</button>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>Focus Timer</h2>
+        Minutes: <input type="number" id="minutesInput" value="25" min="1">
+        <div class="timer" id="timerDisplay">25:00</div>
+
+        <div class="progress">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+
+        <button onclick="startTimer()">Start</button>
+        <button onclick="pauseTimer()">Pause</button>
+        <button onclick="resetTimer()">Reset</button>
+    </div>
+
+    <div class="card">
+        <h2>Performance Stats</h2>
+        <p id="sessions">Sessions Completed: 0</p>
+        <p id="streak">Current Streak: 0 days</p>
+    </div>
+
+    <div class="card">
+        <h2>3-Minute Reset</h2>
+        <p>Follow the breathing circle</p>
+        <div class="breath"></div>
+    </div>
+
+</div>
+
+<footer>
+© 2026 MindForge | Mental Performance Training
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
